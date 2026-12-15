@@ -69,7 +69,7 @@ GDSII (mesh_4x4_top.gds)
 | Total std-cell area     | **153,927.4 µm²**             |
 | Core utilization        | **65.68%**                    |
 | Clock period            | **6.970 ns**                  |
-| Clock frequency         | **143.472 MHz**               |
+| Clock frequency         | **150.472 MHz**               |
 | Setup slack             | **+1.041 ns**                 |
 | Data path delay         | **5.474 ns**                  |
 | Total power             | **24.8643 mW**                |
